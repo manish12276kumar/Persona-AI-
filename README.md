@@ -18,6 +18,10 @@ This chatbot simulates conversations with **Hitesh Choudhary**, a popular coding
 
 ---
 
+## Screenshot
+
+![alt text](<Screenshot (18).png>) ![alt text](<Screenshot (19).png>) ![alt text](<Screenshot (20).png>)
+
 ## 📂 Project Structure
 
 ```
@@ -106,3 +110,4 @@ All persona content is generated dynamically using AI.
 **Manish Kumar**  
 - 💼 Developer  
 - 📧 Contact: your-email@example.com
+
